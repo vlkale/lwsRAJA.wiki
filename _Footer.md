@@ -1,1 +1,1 @@
-Please e-mail me at <vivek.lkale@gmail.com> if you have questions or comments about the code in this repository, in particular the code that would be my contribution to RAJA's main repository.
+Please e-mail me at <vivek.lkale@gmail.com> if you have questions or comments about the code in this repository, in particular the code that I'm working on to contribute to RAJA's main repository.
