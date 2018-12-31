@@ -1,1 +1,1 @@
-Please don't hesitate to e-mail me at vivek.lkale@gmail.com if you have any questions about the forked repository code or the reason that I've done it.
+Please e-mail me at <vivek.lkale@gmail.com> if you have questions or comments about the code in this repository, in particular the code that would be my contribution to RAJA's main repository.
