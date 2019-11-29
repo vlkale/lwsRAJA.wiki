@@ -1,6 +1,4 @@
-Welcome to the RAJA-fork-lw-sched wiki!
-
-This wiki is maintained by the repository's (currently) only developer, Vivek Kale. 
+Welcome to the RAJA-fork-lw-sched wiki! This wiki is maintained by the repository's (currently) only developer, Vivek Kale. 
 
 # Description
 
