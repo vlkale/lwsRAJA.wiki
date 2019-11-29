@@ -4,7 +4,7 @@ This wiki is maintained by the repository's (currently) only developer, Vivek Ka
 
 # Description
 
-The repository contains a fork of RAJA in which a low-overhead scheduling library is used as a submodule so that the ```forall statement can use one of the loop scheduling strategies developed from the low-overhead loop scheduling library.
+The repository contains a fork of RAJA in which a low-overhead scheduling library is used as a submodule so that the 'forall' statement can use one of the loop scheduling strategies developed from the low-overhead loop scheduling library.
 
 The mixed static/dynamic loop scheduling strategy is the core loop scheduling strategy of the library. All other loop strategies in the library are optimizations over the core loop scheduling strategy. The library facilitates for other loop scheduling strategies not derived from the core loop scheduling strategy.
 
