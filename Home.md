@@ -11,7 +11,7 @@ For a loop of an application program implemented using the RAJA library, when an
 
 # Publications and Poster 
 
-1. Performance Portability of User-defined Schedules
+1. Performance Portability of User-defined Schedules. Vivek Kale and Oscar Hernadez. US Department of Energy's Performance, Productivity and Portability Workshop. Denver, Colorado, USA.
 
 
 # Relevant Projects
