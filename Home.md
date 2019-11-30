@@ -18,5 +18,6 @@ For a loop of an application program implemented using the RAJA library, when an
 
 Other relevant projects are projects those applications programs, especially those written in MPI+OpenMP, that can make use of RAJA, and in particular making use of the features of lightweight loop scheduling which is in this fork of RAJA. Here is the list of relevant projects: 
 
-    1. MiniVite from the ECP project ExaGraph for Graph algorithms, which is a graph algorithm code with across-node and within-node load imbalance in each application code. 
-    2. Grid from the ECP Lattice QCD project, which is a stencil code with regular computation and that has load balanced but has lots of computation in each application timestep. 
+1. MiniVite from the ECP project ExaGraph for Graph algorithms, which is a graph algorithm code with across-node and within-node load imbalance in each application code.
+ 
+2. Grid from the ECP Lattice QCD project, which is a stencil code with regular computation and that has load balanced but has lots of computation in each application timestep. 
